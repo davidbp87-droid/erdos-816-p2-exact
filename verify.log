@@ -1,0 +1,15 @@
+N=5: p2=3 deg=[2, 2, 1, 1, 0] forbidden=None
+N=6: p2=6 deg=[3, 3, 2, 2, 1, 1] forbidden=None
+N=7: p2=6 deg=[3, 3, 2, 2, 1, 1, 0] forbidden=None
+N=8: p2=10 deg=[4, 4, 3, 3, 2, 2, 1, 1] forbidden=None
+N=9: p2=11 deg=[4, 4, 3, 3, 2, 2, 2, 1, 1] forbidden=None
+N=10: p2=15 deg=[5, 5, 4, 4, 3, 3, 2, 2, 1, 1] forbidden=None
+N=11: p2=16 deg=[5, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1] forbidden=None
+N=12: p2=21 deg=[6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1] forbidden=None
+N=13: p2=22 deg=[6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 2, 1, 1] forbidden=None
+N=14: p2=28 deg=[7, 7, 6, 6, 5, 5, 4, 4, 3, 3, 2, 2, 1, 1] forbidden=None
+brute force p2(5)=3 time=0.0s
+brute force p2(6)=6 time=0.1s
+brute force p2(7)=6 time=7.4s
+negative controls: PASS
+VERIFY PASS
